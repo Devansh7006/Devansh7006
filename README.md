@@ -2,6 +2,10 @@
   <img src="./assets/devansh-banner.png" width="100%" alt="Devansh Goyal Banner" />
 </p>
 
+<h1 align="center">Devansh Goyal | Cybersecurity Engineer</h1>
+
+I build tools for threat detection and digital forensics. My projects include [Dikoryx](https://github.com/Devansh7006/Dikoryx) for detecting insider threats and [Kavach](https://github.com/Devansh7006/Kavach) for analyzing multimedia evidence.
+
 <p align="center">
   <img src="./assets/who-i-am.png" width="100%" alt="Who I Am" />
 </p> 
@@ -24,7 +28,7 @@
           <td align="center"><br><a href="https://linkedin.com/in/goyaldevansh" title="Linkedin"><img src="https://cdn.jsdelivr.net/gh/yogeshwaran01/yogeshwaran01@latest/svgs/linkedin.svg" alt="Linkedin" width="40px" height="40px"></a><br><br></td>
           <td align="center"><br><a href="https://github.com/Devansh7006" title="GitHub"><img src="https://cdn.simpleicons.org/github/FFFFFF" alt="GitHub" width="40px" height="40px"></a><br><br></td>
           <td align="center"><br><a href="mailto:devanshgoyal1402@gmail.com" title="Gmail"><img src="https://cdn.jsdelivr.net/gh/yogeshwaran01/yogeshwaran01@latest/svgs/gmail.svg" alt="Gmail" width="40px" height="40px"></a><br><br></td>
-          <td align="center"><br><a href="https://github.com/Devansh7006" title="Portfolio"><img src="https://cdn.jsdelivr.net/gh/yogeshwaran01/yogeshwaran01@latest/svgs/website.svg" alt="Portfolio" width="40px" height="40px"></a><br><br></td>
+          <td align="center"><br><a href="https://github.com/Devansh7006/Devansh-portfolio" title="Portfolio"><img src="https://cdn.jsdelivr.net/gh/yogeshwaran01/yogeshwaran01@latest/svgs/website.svg" alt="Portfolio" width="40px" height="40px"></a><br><br></td>
         </tr>
       </table>
     </td>
