@@ -15,16 +15,16 @@
     <td align="center">
       <table border="0" cellspacing="0" cellpadding="8">
         <tr>
-          <th>Linkedin</th>
+          <th>LinkedIn</th>
           <th>GitHub</th>
           <th>Gmail</th>
           <th>Portfolio</th>
         </tr>
         <tr>
-          <td align="center"><br><a href="https://linkedin.com/in/goyaldevansh" title="Linkedin"><img src="https://cdn.jsdelivr.net/gh/yogeshwaran01/yogeshwaran01@latest/svgs/linkedin.svg" alt="Linkedin" width="40px" height="40px"></a><br><br></td>
+          <td align="center"><br><a href="https://linkedin.com/in/goyaldevansh" title="LinkedIn"><img src="https://cdn.jsdelivr.net/gh/yogeshwaran01/yogeshwaran01@latest/svgs/linkedin.svg" alt="LinkedIn" width="40px" height="40px"></a><br><br></td>
           <td align="center"><br><a href="https://github.com/Devansh7006" title="GitHub"><img src="https://cdn.simpleicons.org/github/FFFFFF" alt="GitHub" width="40px" height="40px"></a><br><br></td>
           <td align="center"><br><a href="mailto:devanshgoyal1402@gmail.com" title="Gmail"><img src="https://cdn.jsdelivr.net/gh/yogeshwaran01/yogeshwaran01@latest/svgs/gmail.svg" alt="Gmail" width="40px" height="40px"></a><br><br></td>
-          <td align="center"><br><a href="https://github.com/Devansh7006" title="Portfolio"><img src="https://cdn.jsdelivr.net/gh/yogeshwaran01/yogeshwaran01@latest/svgs/website.svg" alt="Portfolio" width="40px" height="40px"></a><br><br></td>
+          <td align="center"><br><a href="https://devanshgoyal.tech/" title="Portfolio"><img src="https://cdn.jsdelivr.net/gh/yogeshwaran01/yogeshwaran01@latest/svgs/website.svg" alt="Portfolio" width="40px" height="40px"></a><br><br></td>
         </tr>
       </table>
     </td>
@@ -67,9 +67,9 @@
       <td align="center" width="10%"><img src="https://skillicons.dev/icons?i=java" width="40px"/><br>Java</td>
       <td align="center" width="10%"><img src="https://skillicons.dev/icons?i=go" width="40px"/><br>Go</td>
       <td align="center" width="10%"><img src="https://skillicons.dev/icons?i=postgres" width="40px"/><br>Postgres</td>
-      <td align="center" width="10%"><img src="https://skillicons.dev/icons?i=mysql" width="40px"/><br>MySQL</td>
-      <td align="center" width="10%"><img src="https://skillicons.dev/icons?i=sqlite" width="40px"/><br>SQLite</td>
-      <td align="center" width="10%"><img src="https://skillicons.dev/icons?i=regex" width="40px"/><br>RegEx</td>
+      <td align="center" width="10%"><img src="https://skillicons.dev/icons?i=fastapi" width="40px" alt=""/><br>FastAPI</td>
+      <td align="center" width="10%"><img src="https://cdn.simpleicons.org/langchain/36A68E" width="40px" alt=""/><br>LangChain</td>
+      <td align="center" width="10%"><img src="https://cdn.simpleicons.org/langgraph/319E87" width="40px" alt=""/><br>LangGraph</td>
     </tr>
     <!-- ROW 3: Security Automation, Cloud & Infrastructure -->
     <tr>
@@ -82,7 +82,7 @@
       <td align="center" width="10%"><img src="https://skillicons.dev/icons?i=cloudflare" width="40px"/><br>Cloudflare</td>
       <td align="center" width="10%"><img src="https://skillicons.dev/icons?i=postman" width="40px"/><br>Postman</td>
       <td align="center" width="10%"><img src="https://skillicons.dev/icons?i=vercel" width="40px"/><br>Vercel</td>
-      <td align="center" width="10%"><img src="https://skillicons.dev/icons?i=vscode" width="40px"/><br>VS Code</td>
+      <td align="center" width="10%"><img src="https://cdn.simpleicons.org/n8n/EA4B71" width="40px" alt=""/><br>n8n</td>
     </tr>
   </table>
 </div>
