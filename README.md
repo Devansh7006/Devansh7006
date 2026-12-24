@@ -45,44 +45,40 @@
 
 <div align="center">
   <table width="100%">
-    <!-- ROW 1: Security, Forensics & Telemetry -->
     <tr>
-      <td align="center" width="10%"><img src="https://cdn.simpleicons.org/wireshark/1679A7" width="40px"/><br>Wireshark</td>
-      <td align="center" width="10%"><img src="https://cdn.simpleicons.org/burpsuite/FF6633" width="40px"/><br>Burp Suite</td>
-      <td align="center" width="10%"><img src="https://cdn.simpleicons.org/metasploit/136FFB" width="40px"/><br>Metasploit</td>
-      <td align="center" width="10%"><img src="https://skillicons.dev/icons?i=kali" width="40px"/><br>Kali Linux</td>
-      <td align="center" width="10%"><img src="https://skillicons.dev/icons?i=linux" width="40px"/><br>Linux</td>
-      <td align="center" width="10%"><img src="https://cdn.simpleicons.org/splunk/F47C20" width="40px"/><br>Splunk</td>
-      <td align="center" width="10%"><img src="https://cdn.simpleicons.org/torproject/7D4698" width="40px"/><br>Tor</td>
-      <td align="center" width="10%"><img src="https://cdn.simpleicons.org/owasp/FFFFFF" width="40px"/><br>OWASP</td>
-      <td align="center" width="10%"><img src="https://skillicons.dev/icons?i=bash" width="40px"/><br>Bash</td>
-      <td align="center" width="10%"><img src="https://skillicons.dev/icons?i=powershell" width="40px"/><br>PowerShell</td>
+      <td align="center" width="33%"><img src="https://cdn.simpleicons.org/owasp/4DA4E8" width="40" height="40" alt=""/><br>OWASP LLM Top 10</td>
+      <td align="center" width="33%"><img src="./assets/skills/prompt-defense.svg" width="40" height="40" alt=""/><br>Prompt Injection Defense</td>
+      <td align="center" width="33%"><img src="./assets/skills/atlas.svg" width="40" height="40" alt=""/><br>MITRE ATLAS</td>
     </tr>
-    <!-- ROW 2: Languages & Systems Programming -->
     <tr>
-      <td align="center" width="10%"><img src="https://skillicons.dev/icons?i=py" width="40px"/><br>Python</td>
-      <td align="center" width="10%"><img src="https://skillicons.dev/icons?i=rust" width="40px"/><br>Rust</td>
-      <td align="center" width="10%"><img src="https://skillicons.dev/icons?i=c" width="40px"/><br>C</td>
-      <td align="center" width="10%"><img src="https://skillicons.dev/icons?i=cpp" width="40px"/><br>C++</td>
-      <td align="center" width="10%"><img src="https://skillicons.dev/icons?i=java" width="40px"/><br>Java</td>
-      <td align="center" width="10%"><img src="https://skillicons.dev/icons?i=go" width="40px"/><br>Go</td>
-      <td align="center" width="10%"><img src="https://skillicons.dev/icons?i=postgres" width="40px"/><br>Postgres</td>
-      <td align="center" width="10%"><img src="https://skillicons.dev/icons?i=fastapi" width="40px" alt=""/><br>FastAPI</td>
-      <td align="center" width="10%"><img src="https://cdn.simpleicons.org/langchain/36A68E" width="40px" alt=""/><br>LangChain</td>
-      <td align="center" width="10%"><img src="https://cdn.simpleicons.org/langgraph/319E87" width="40px" alt=""/><br>LangGraph</td>
+      <td align="center" width="33%"><img src="./assets/skills/red-team.svg" width="40" height="40" alt=""/><br>AI Red Teaming</td>
+      <td align="center" width="33%"><img src="./assets/skills/guardrails.svg" width="40" height="40" alt=""/><br>Guardrails &amp; Evals</td>
+      <td align="center" width="33%"><img src="./assets/skills/stride.svg" width="40" height="40" alt=""/><br>Threat Modeling (STRIDE)</td>
     </tr>
-    <!-- ROW 3: Security Automation, Cloud & Infrastructure -->
     <tr>
-      <td align="center" width="10%"><img src="https://skillicons.dev/icons?i=docker" width="40px"/><br>Docker</td>
-      <td align="center" width="10%"><img src="https://skillicons.dev/icons?i=git" width="40px"/><br>Git</td>
-      <td align="center" width="10%"><img src="https://skillicons.dev/icons?i=github" width="40px"/><br>GitHub</td>
-      <td align="center" width="10%"><img src="https://skillicons.dev/icons?i=githubactions" width="40px"/><br>Actions</td>
-      <td align="center" width="10%"><img src="https://skillicons.dev/icons?i=aws" width="40px"/><br>AWS</td>
-      <td align="center" width="10%"><img src="https://skillicons.dev/icons?i=nginx" width="40px"/><br>Nginx</td>
-      <td align="center" width="10%"><img src="https://skillicons.dev/icons?i=cloudflare" width="40px"/><br>Cloudflare</td>
-      <td align="center" width="10%"><img src="https://skillicons.dev/icons?i=postman" width="40px"/><br>Postman</td>
-      <td align="center" width="10%"><img src="https://skillicons.dev/icons?i=vercel" width="40px"/><br>Vercel</td>
-      <td align="center" width="10%"><img src="https://cdn.simpleicons.org/n8n/EA4B71" width="40px" alt=""/><br>n8n</td>
+      <td align="center" width="33%"><img src="./assets/skills/zero-trust.svg" width="40" height="40" alt=""/><br>Zero Trust Architecture</td>
+      <td align="center" width="33%"><img src="./assets/skills/iam.svg" width="40" height="40" alt=""/><br>Least-Privilege IAM</td>
+      <td align="center" width="33%"><img src="./assets/skills/rate-limit.svg" width="40" height="40" alt=""/><br>API Rate Limiting</td>
+    </tr>
+    <tr>
+      <td align="center" width="33%"><img src="./assets/skills/rag.svg" width="40" height="40" alt=""/><br>Retrieval-Augmented Generation (RAG)</td>
+      <td align="center" width="33%"><img src="https://cdn.simpleicons.org/langchain/36A68E" width="40" height="40" alt=""/><br>LangChain</td>
+      <td align="center" width="33%"><img src="https://cdn.simpleicons.org/langgraph/319E87" width="40" height="40" alt=""/><br>LangGraph</td>
+    </tr>
+    <tr>
+      <td align="center" width="33%"><img src="https://skillicons.dev/icons?i=py" width="40" height="40" alt=""/><br>Python (Core &amp; Async)</td>
+      <td align="center" width="33%"><img src="https://skillicons.dev/icons?i=fastapi" width="40" height="40" alt=""/><br>FastAPI</td>
+      <td align="center" width="33%"><img src="https://skillicons.dev/icons?i=postgres" width="40" height="40" alt=""/><br>SQL (PostgreSQL)</td>
+    </tr>
+    <tr>
+      <td align="center" width="33%"><img src="./assets/skills/rest.svg" width="40" height="40" alt=""/><br>RESTful API Design</td>
+      <td align="center" width="33%"><img src="https://skillicons.dev/icons?i=linux" width="40" height="40" alt=""/><br>Linux Systems Internals</td>
+      <td align="center" width="33%"><img src="https://skillicons.dev/icons?i=docker" width="40" height="40" alt=""/><br>Docker</td>
+    </tr>
+    <tr>
+      <td align="center" width="33%"><img src="https://cdn.simpleicons.org/n8n/EA4B71" width="40" height="40" alt=""/><br>Security Automation (n8n)</td>
+      <td align="center" width="33%"><img src="https://skillicons.dev/icons?i=git" width="40" height="40" alt=""/><br>Git</td>
+      <td align="center" width="33%"><img src="https://skillicons.dev/icons?i=githubactions" width="40" height="40" alt=""/><br>GitHub Actions</td>
     </tr>
   </table>
 </div>
