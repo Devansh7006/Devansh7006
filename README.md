@@ -102,12 +102,12 @@
 </p>
 
 <div align="center">
-  <a href="https://github.com/Devansh7006/ToolKit">
-    <img src="./assets/toolkit-card.svg" width="49%" alt="ToolKit" />
-  </a>
-  <a href="https://github.com/Devansh7006/Dikoryx">
-    <img src="./assets/dikoryx-card.svg" width="49%" alt="Dikoryx" />
-  </a>
+  <a href="https://github.com/Devansh7006/Dikoryx"><img src="./assets/dikoryx-card.svg" width="400" alt="Dikoryx — Flags insider threats using endpoint activity and behavioral models. Automates CIS compliance checks. Python." /></a>
+  <a href="https://github.com/Devansh7006/Kavach"><img src="./assets/kavach-card.svg" width="400" alt="Kavach — Classifies phishing emails and checks images, video and audio for signs of manipulation. JavaScript." /></a>
+</div>
+<div align="center">
+  <a href="https://github.com/Devansh7006/Field_shift"><img src="./assets/field-shift-card.svg" width="400" alt="Field_shift — Maps crop health and soil moisture with satellite data. Forked from Aarav-bit/Field_shift. TypeScript." /></a>
+  <a href="https://github.com/Devansh7006/VPN-detector"><img src="./assets/vpn-detector-card.svg" width="400" alt="VPN-detector — Investigates VPN connections, checks for WebRTC leaks and maps network activity. JavaScript." /></a>
 </div>
 
 <br>
